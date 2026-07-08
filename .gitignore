@@ -1,0 +1,55 @@
+gitignore# ==========================================
+# Python Cache and Build Files
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.spyderproject
+.spyproject
+.ipynb_checkpoints
+.coverage
+htmlcov/
+.nox/
+.tox/
+
+# Python Environments
+.venv/
+venv/
+ENV/
+env/
+
+# ==========================================
+# Node.js Cache and Build Files
+# ==========================================
+node_modules/
+.npm/
+.eslintcache
+.stylelintcache
+.node_repl_history
+.cache/
+dist/
+build/
+
+# Frontend Framework Caches (Optional but highly recommended)
+.next/
+.nuxt/
+.vuepress/.temp
+.vuepress/.react
+.turbo/
+.parcel-cache/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==========================================
+# System / OS Caches
+# ==========================================
+.DS_Store
+Thumbs.db
